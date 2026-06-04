@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Class LabraryBase Business Layer/Class LabraryBase Business Layer.csproj" Id="023866b2-bb10-4409-b2c7-a9c6b16d0dec" />
+  <Project Path="../DataAccess_leyar/DataAccess_leyar.csproj" Id="fc9159ba-d900-4e01-9205-7c4c13a2d489" />
+  <Project Path="UI_Leyar.csproj" Id="92de232b-a19c-4b4c-9f36-2045bb5be958" />
+</Solution>
